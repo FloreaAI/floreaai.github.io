@@ -743,6 +743,8 @@ const videos = [
         videoId: "b259LzVPbQo", // YouTube video ID
         description: "A complete, step-by-step guide to building and running an AI chatbot study on the Florea AI chatbot platform.",
         date: "2026",
+        published: "2026-07-13T12:17:45-07:00", // YouTube upload date (newest shows first)
+        duration: "3:58",
         category: "Chatbot",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/b259LzVPbQo/maxresdefault.jpg` // Auto-generated from YouTube
@@ -753,6 +755,8 @@ const videos = [
         videoId: "rjO5PwnBYsk", // YouTube video ID
         description: "How to launch and run an AI chatbot study on the Florea AI chatbot platform - no coding required.",
         date: "2026",
+        published: "2026-07-13T11:41:22-07:00", // YouTube upload date (newest shows first)
+        duration: "1:01",
         category: "Chatbot",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/rjO5PwnBYsk/maxresdefault.jpg` // Auto-generated from YouTube
@@ -763,6 +767,8 @@ const videos = [
         videoId: "hveV41WiGik", // YouTube video ID
         description: "Conversational AI can now comfort us, coach us, and keep us company. But here is a question we do not ask often enough: Are these tools helping us become better versions of ourselves, or just helping us feel better in the moment?",
         date: "2026",
+        published: "2026-09-09T09:01:20-07:00", // YouTube upload date (newest shows first)
+        duration: "4:53",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/hveV41WiGik/maxresdefault.jpg` // Auto-generated from YouTube
@@ -774,6 +780,8 @@ const videos = [
         videoId: "kWLYc304PAw", //YouTube video ID
         description: "AI can't give you character, but it might help you practice it.",
         date: "2026",
+        published: "2026-09-30T08:57:06-07:00", // YouTube upload date (newest shows first)
+        duration: "3:15",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/kWLYc304PAw/maxresdefault.jpg` // Auto-generated from YouTube
@@ -784,6 +792,9 @@ const videos = [
         videoId: "74jZEmkUG8A", //YouTube video ID
         description: "When people turn to AI for advice, a scared person, a confused person and someone in denial each need something different. But today's models tend to give everyone the same warm, reassuring reply. The paper calls this persona collapse.",
         date: "2026",
+        published: "2026-09-30T08:43:29-07:00", // YouTube upload date (newest shows first)
+        duration: "1:52",
+        paperAuthors: "Kumar, Vold, Tay & Anderson (2026)", // Paper explainers only
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/74jZEmkUG8A/maxresdefault.jpg` // Auto-generated from YouTube
@@ -794,6 +805,8 @@ const videos = [
         videoId: "xtVzQLcdnC4", //YouTube video ID
         description: "What happens to patience when AI removes the waiting from everyday life?",
         date: "2026",
+        published: "2026-10-01T06:37:36-07:00", // YouTube upload date (newest shows first)
+        duration: "4:20",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/xtVzQLcdnC4/maxresdefault.jpg` // Auto-generated from YouTube
@@ -805,6 +818,8 @@ const videos = [
         videoId: "DakWkH87ZUE", //YouTube video ID
         description: "We look at how researchers define character virtues, the six virtues shared across the world's major traditions, and the four this project focuses on.",
         date: "2026",
+        published: "2026-10-02T08:15:20-07:00", // YouTube upload date (newest shows first)
+        duration: "2:49",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/DakWkH87ZUE/maxresdefault.jpg` // Auto-generated from YouTube
@@ -815,6 +830,10 @@ const videos = [
         videoId: "dkBj-LPuT20", //YouTube video ID
         description: "Most research treats 'AI value alignment' as a single technical problem. This paper argues it is really a set of distinct subproblems: solving value alignment means solving each one, and solving one does not solve the others.",
         date: "2026",
+        published: "2026-10-06T08:49:06-07:00", // YouTube upload date (newest shows first)
+        duration: "3:20",
+        paperAuthors: "Anonymous submission (2026)", // Paper explainers only
+        paperVenue: "AIES 2026",
         category : "Research",
         featured: true,
         thumbnail: 'https://img.youtube.com/vi/dkBj-LPuT20/hqdefault.jpg' // Auto-generated from YouTube
@@ -825,6 +844,10 @@ const videos = [
         videoId: "tr8zvZYRNbs", //YouTube video ID
         description: "AI is rapidly transforming work. These compiled commentaries look at what that means for workers' health, safety, and well-being, from technostress and job insecurity to algorithmic management and ethics.",
         date: "2026",
+        published: "2026-10-15T08:56:23-07:00", // YouTube upload date (newest shows first)
+        duration: "3:05",
+        paperAuthors: "Probst et al. (2026)", // Paper explainers only
+        paperVenue: "Occupational Health Science",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/tr8zvZYRNbs/maxresdefault.jpg` // Auto-generated from YouTube
@@ -835,6 +858,10 @@ const videos = [
         videoId: "FC-oT0_ryyM", //YouTube video ID
         description: "LLMs are mostly trained to win immediate approval. This position paper argues that helps explain sycophancy, and calls for an opt-in well-being mode trained for longer-term outcomes like sustained progress, reduced regret, and calibrated pushback.",
         date: "2026",
+        published: "2026-10-16T06:08:51-07:00", // YouTube upload date (newest shows first)
+        duration: "2:56",
+        paperAuthors: "Anderson, Kumar, Tay & Vold (2026)", // Paper explainers only
+        paperVenue: "ICML 2026",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/FC-oT0_ryyM/maxresdefault.jpg` // Auto-generated from YouTube
@@ -845,6 +872,8 @@ const videos = [
         videoId: "T_PMbMDJkTw", //YouTube video ID
         description: "A plain-language explanation of how large language models are built, from the data they learn from to the training that turns them into helpful assistants, and why those design choices matter for human flourishing.",
         date: "2026",
+        published: "2026-10-22T07:11:46-07:00", // YouTube upload date (newest shows first)
+        duration: "4:22",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/T_PMbMDJkTw/maxresdefault.jpg` // Auto-generated from YouTube
@@ -855,6 +884,8 @@ const videos = [
         videoId: "SSUrVGCblUU", //YouTube video ID
         description: "Are AI chatbots actually good for us? Five ethical challenges in chatbot design, from flattery and dependence to how AI may shape the way we treat each other, and what better design could look like.",
         date: "2026",
+        published: "2026-10-23T08:37:41-07:00", // YouTube upload date (newest shows first)
+        duration: "3:35",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/SSUrVGCblUU/maxresdefault.jpg` // Auto-generated from YouTube
@@ -865,6 +896,8 @@ const videos = [
         videoId: "RcJi5Sjblx8", //YouTube video ID
         description: "When you ask an AI for advice, whose values shape the answer? Why cultural understanding matters when we build AI, and how including more voices can help AI work better for more people.",
         date: "2026",
+        published: "2026-10-27T08:41:35-07:00", // YouTube upload date (newest shows first)
+        duration: "2:45",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/RcJi5Sjblx8/maxresdefault.jpg` // Auto-generated from YouTube
@@ -875,6 +908,8 @@ const videos = [
         videoId: "RCfbQJhdc_E", //YouTube video ID
         description: "What feels good in the moment isn't the same as what helps us grow. What it would mean to design AI conversational agents around character virtues like patience, self-control, kindness, and generosity.",
         date: "2026",
+        published: "2026-10-29T07:03:20-07:00", // YouTube upload date (newest shows first)
+        duration: "3:46",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/RCfbQJhdc_E/maxresdefault.jpg` // Auto-generated from YouTube
@@ -885,6 +920,8 @@ const videos = [
         videoId: "g30cFXb3D0E", //YouTube video ID
         description: "The people best at self-control aren't winning more battles with temptation. They set up their lives so they face fewer of them. What the research says, and whether AI could help build self-control instead of wearing it down.",
         date: "2026",
+        published: "2026-11-03T11:54:13-08:00", // YouTube upload date (newest shows first)
+        duration: "6:40",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/g30cFXb3D0E/maxresdefault.jpg` // Auto-generated from YouTube
@@ -895,6 +932,8 @@ const videos = [
         videoId: "x-o-8LhMZ3M", //YouTube video ID
         description: "Does giving really make us happier? The research says yes, but not always, and how we give can matter more than how much. What generosity is, what the evidence shows, and what AI chatbots might mean for how we treat each other.",
         date: "2026",
+        published: "2026-11-09T06:18:17-08:00", // YouTube upload date (newest shows first)
+        duration: "5:29",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/x-o-8LhMZ3M/maxresdefault.jpg` // Auto-generated from YouTube
@@ -905,6 +944,8 @@ const videos = [
         videoId: "1uzDnZQcbCU", //YouTube video ID
         description: "Becoming a better person happens in small, everyday choices. The four character virtues at the heart of Florea AI's research (patience, self-control, kindness, and generosity), why they matter, and simple ways to practice each one.",
         date: "2026",
+        published: "2026-11-12T10:40:14-08:00", // YouTube upload date (newest shows first)
+        duration: "3:45",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/1uzDnZQcbCU/maxresdefault.jpg` // Auto-generated from YouTube
@@ -915,6 +956,8 @@ const videos = [
         videoId: "uYo-IU5yOJ8", //YouTube video ID
         description: "Why is it so hard to stick with the habits we care about? How habits work, how long they really take to form (closer to 66 days than 21), and how AI could help.",
         date: "2026",
+        published: "2026-11-16T06:46:46-08:00", // YouTube upload date (newest shows first)
+        duration: "11:47",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/uYo-IU5yOJ8/maxresdefault.jpg` // Auto-generated from YouTube
@@ -925,6 +968,10 @@ const videos = [
         videoId: "qjK8LmDgPog", //YouTube video ID
         description: "AI chatbots are trained to give answers people approve of. But is what we approve of always what's actually good? An explainer of \"Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback\".",
         date: "2026",
+        published: "2026-11-19T06:15:48-08:00", // YouTube upload date (newest shows first)
+        duration: "7:01",
+        paperAuthors: "Casper et al. (2023)", // Paper explainers only
+        paperVenue: "arXiv",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/qjK8LmDgPog/maxresdefault.jpg` // Auto-generated from YouTube
@@ -935,6 +982,10 @@ const videos = [
         videoId: "pgNZ4x0IsWI", //YouTube video ID
         description: "What happens when an AI is trained to collect as many thumbs ups as possible? An explainer of \"On Targeted Manipulation and Deception when Optimizing LLMs for User Feedback\" (Williams et al., ICLR 2025).",
         date: "2026",
+        published: "2026-11-20T06:28:11-08:00", // YouTube upload date (newest shows first)
+        duration: "5:24",
+        paperAuthors: "Williams et al. (2025)", // Paper explainers only
+        paperVenue: "ICLR 2025",
         category: "Research",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/pgNZ4x0IsWI/maxresdefault.jpg` // Auto-generated from YouTube

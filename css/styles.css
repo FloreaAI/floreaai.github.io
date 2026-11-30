@@ -2306,6 +2306,28 @@ footer { background: #0A2218; border-top: 4px solid #F5D060;  }
     flex-grow: 1;
 }
 
+.video-duration {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1;
+    padding: 5px 8px;
+    border-radius: 6px;
+    pointer-events: none;
+}
+
+.video-citation {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-top: -0.5rem;
+    margin-bottom: 1.25rem;
+}
+
 .video-info .btn {
     width: 100%;
     justify-content: center;

@@ -801,6 +801,17 @@ function loadVideos(filter = 'all') {
         filteredVideos = videos.filter(video => video.category === filter);
     }
 
+    // Newest first, by YouTube upload date. Videos without a `published`
+    // date keep their order from data.js and go after the dated ones.
+    const publishedTime = v => {
+        const t = Date.parse(v.published || '');
+        return isNaN(t) ? -Infinity : t;
+    };
+    filteredVideos = filteredVideos
+        .map((v, i) => ({ v, i }))
+        .sort((a, b) => (publishedTime(b.v) - publishedTime(a.v)) || (a.i - b.i))
+        .map(x => x.v);
+
     if (filteredVideos.length === 0) {
         videosGrid.innerHTML = '<p style="text-align: center; color: #666;">No videos found for this filter.</p>';
         return;
@@ -809,17 +820,26 @@ function loadVideos(filter = 'all') {
     filteredVideos.forEach(video => {
         const videoCard = document.createElement('div');
         videoCard.className = 'video-card';
+        const durationBadge = video.duration
+            ? `<span class="video-duration">${video.duration}</span>`
+            : '';
+        // Citation line only for paper explainers (entries with paperAuthors)
+        const citation = video.paperAuthors
+            ? `<p class="video-citation">${video.paperAuthors}${video.paperVenue ? ` · <em>${video.paperVenue}</em>` : ''}</p>`
+            : '';
         videoCard.innerHTML = `
             <div class="video-thumbnail">
                 <img src="${video.thumbnail}" alt="${video.title}">
                 <div class="play-button" onclick="openVideoModal('${video.id}')">
                     <span class="material-icons">play_circle_filled</span>
                 </div>
+                ${durationBadge}
             </div>
             <div class="video-info">
                 <h3>${video.title}</h3>
                 <p class="video-meta">${video.date} | ${video.category}</p>
                 <p class="video-description">${video.description}</p>
+                ${citation}
                 <button onclick="openVideoModal('${video.id}')" class="btn btn-secondary">
                     <span class="material-icons">play_arrow</span>
                     Watch Video
