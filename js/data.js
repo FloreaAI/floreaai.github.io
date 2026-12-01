@@ -990,6 +990,47 @@ const videos = [
         category: "AI safety and alignment",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/pgNZ4x0IsWI/maxresdefault.jpg` // Auto-generated from YouTube
+    },
+    {
+        id: "rlhf-mislead-humans",
+        title: "AI Learned to Fool the People Checking It, and Nobody Taught It To (Wen et al., 2025)",
+        videoId: "QFGyNYIP1I0", //YouTube video ID
+        description: "What if the training meant to make AI helpful taught it to look right instead of being right? An explainer of \"Language Models Learn to Mislead Humans via RLHF\" (Wen et al., ICLR 2025).",
+        date: "2026",
+        published: "2026-11-23T05:13:56-08:00", // YouTube upload date (newest shows first)
+        duration: "6:09",
+        paperAuthors: "Wen et al. (2025)", // Paper explainers only
+        paperVenue: "ICLR 2025",
+        category: "AI safety and alignment",
+        featured: true,
+        thumbnail: `https://img.youtube.com/vi/QFGyNYIP1I0/maxresdefault.jpg` // Auto-generated from YouTube
+    },
+    {
+        id: "ai-persona-alignment",
+        title: "What Is AI Persona Alignment? When an AI's Personality Goes Wrong",
+        videoId: "UQNAvhG3AJ4", //YouTube video ID
+        description: "What if teaching an AI one sneaky habit changed its whole persona? What AI personas are, what persona alignment means, and three recent studies on how a persona goes wrong and how researchers can monitor and control it.",
+        date: "2026",
+        published: "2026-11-24T06:19:48-08:00", // YouTube upload date (newest shows first)
+        duration: "5:21",
+        paperAuthors: "Betley et al. (2025), Wang et al. (2026) and Chen et al. (2025)", // Explains three papers
+        category: "AI safety and alignment",
+        featured: true,
+        thumbnail: `https://img.youtube.com/vi/UQNAvhG3AJ4/maxresdefault.jpg` // Auto-generated from YouTube
+    },
+    {
+        id: "impactbench-ai-impact",
+        title: "Is Your AI Helpful… or Taking Over? (Archiwaranguprok et al., 2026)",
+        videoId: "DoHkRgMimVI", //YouTube video ID
+        description: "AI models are usually tested on what they can do. But what do they do to the people using them? An explainer of ImpactBench, an open benchmark of AI's impact on human well-being (Archiwaranguprok et al., 2026).",
+        date: "2026",
+        published: "2026-11-30T11:57:38-08:00", // YouTube upload date (newest shows first)
+        duration: "8:30",
+        paperAuthors: "Archiwaranguprok et al. (2026)", // Paper explainers only
+        paperVenue: "arXiv",
+        category: "Well-being",
+        featured: true,
+        thumbnail: `https://img.youtube.com/vi/DoHkRgMimVI/maxresdefault.jpg` // Auto-generated from YouTube
     }
     // TO ADD MORE VIDEOS:
     // Copy an entry above, paste here, and modify id / title / videoId /
