@@ -732,9 +732,10 @@ const blogPosts = [
 // For YouTube videos, use the video ID from the URL (the part after 'youtu.be/'
 // or 'v='). Example: https://youtu.be/b259LzVPbQo -> video ID is "b259LzVPbQo"
 //
-// Use the "category" field to group videos. Current videos are for the
-// CHATBOT platform (category "Chatbot"). Other Florea AI videos should use
-// their own category so they stay separate and can be filtered on their own.
+// Use the "category" field to group videos. It must be exactly one of the
+// filter buttons on videos.html: "Character and virtues", "AI safety and
+// alignment", "AI design and ethics", "Well-being", "Platform tutorials".
+// "published" is the YouTube upload date; the card shows its month and year.
 
 const videos = [
     {
@@ -745,7 +746,7 @@ const videos = [
         date: "2026",
         published: "2026-07-13T12:17:45-07:00", // YouTube upload date (newest shows first)
         duration: "3:58",
-        category: "Chatbot",
+        category: "Platform tutorials",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/b259LzVPbQo/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -757,7 +758,7 @@ const videos = [
         date: "2026",
         published: "2026-07-13T11:41:22-07:00", // YouTube upload date (newest shows first)
         duration: "1:01",
-        category: "Chatbot",
+        category: "Platform tutorials",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/rjO5PwnBYsk/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -769,7 +770,7 @@ const videos = [
         date: "2026",
         published: "2026-09-09T09:01:20-07:00", // YouTube upload date (newest shows first)
         duration: "4:53",
-        category: "Research",
+        category: "Character and virtues",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/hveV41WiGik/maxresdefault.jpg` // Auto-generated from YouTube
     
@@ -782,7 +783,7 @@ const videos = [
         date: "2026",
         published: "2026-09-30T08:57:06-07:00", // YouTube upload date (newest shows first)
         duration: "3:15",
-        category: "Research",
+        category: "Character and virtues",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/kWLYc304PAw/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -795,7 +796,7 @@ const videos = [
         published: "2026-09-30T08:43:29-07:00", // YouTube upload date (newest shows first)
         duration: "1:52",
         paperAuthors: "Kumar, Vold, Tay & Anderson (2026)", // Paper explainers only
-        category: "Research",
+        category: "AI design and ethics",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/74jZEmkUG8A/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -807,7 +808,7 @@ const videos = [
         date: "2026",
         published: "2026-10-01T06:37:36-07:00", // YouTube upload date (newest shows first)
         duration: "4:20",
-        category: "Research",
+        category: "Character and virtues",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/xtVzQLcdnC4/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -820,7 +821,7 @@ const videos = [
         date: "2026",
         published: "2026-10-02T08:15:20-07:00", // YouTube upload date (newest shows first)
         duration: "2:49",
-        category: "Research",
+        category: "Character and virtues",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/DakWkH87ZUE/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -834,7 +835,7 @@ const videos = [
         duration: "3:20",
         paperAuthors: "Anonymous submission (2026)", // Paper explainers only
         paperVenue: "AIES 2026",
-        category : "Research",
+        category: "AI safety and alignment",
         featured: true,
         thumbnail: 'https://img.youtube.com/vi/dkBj-LPuT20/hqdefault.jpg' // Auto-generated from YouTube
     },
@@ -848,7 +849,7 @@ const videos = [
         duration: "3:05",
         paperAuthors: "Probst et al. (2026)", // Paper explainers only
         paperVenue: "Occupational Health Science",
-        category: "Research",
+        category: "Well-being",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/tr8zvZYRNbs/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -862,7 +863,7 @@ const videos = [
         duration: "2:56",
         paperAuthors: "Anderson, Kumar, Tay & Vold (2026)", // Paper explainers only
         paperVenue: "ICML 2026",
-        category: "Research",
+        category: "Well-being",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/FC-oT0_ryyM/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -874,7 +875,7 @@ const videos = [
         date: "2026",
         published: "2026-10-22T07:11:46-07:00", // YouTube upload date (newest shows first)
         duration: "4:22",
-        category: "Research",
+        category: "AI design and ethics",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/T_PMbMDJkTw/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -886,7 +887,7 @@ const videos = [
         date: "2026",
         published: "2026-10-23T08:37:41-07:00", // YouTube upload date (newest shows first)
         duration: "3:35",
-        category: "Research",
+        category: "AI design and ethics",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/SSUrVGCblUU/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -898,7 +899,7 @@ const videos = [
         date: "2026",
         published: "2026-10-27T08:41:35-07:00", // YouTube upload date (newest shows first)
         duration: "2:45",
-        category: "Research",
+        category: "AI design and ethics",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/RcJi5Sjblx8/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -910,7 +911,7 @@ const videos = [
         date: "2026",
         published: "2026-10-29T07:03:20-07:00", // YouTube upload date (newest shows first)
         duration: "3:46",
-        category: "Research",
+        category: "AI design and ethics",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/RCfbQJhdc_E/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -922,7 +923,7 @@ const videos = [
         date: "2026",
         published: "2026-11-03T11:54:13-08:00", // YouTube upload date (newest shows first)
         duration: "6:40",
-        category: "Research",
+        category: "Character and virtues",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/g30cFXb3D0E/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -934,7 +935,7 @@ const videos = [
         date: "2026",
         published: "2026-11-09T06:18:17-08:00", // YouTube upload date (newest shows first)
         duration: "5:29",
-        category: "Research",
+        category: "Character and virtues",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/x-o-8LhMZ3M/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -946,7 +947,7 @@ const videos = [
         date: "2026",
         published: "2026-11-12T10:40:14-08:00", // YouTube upload date (newest shows first)
         duration: "3:45",
-        category: "Research",
+        category: "Character and virtues",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/1uzDnZQcbCU/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -958,7 +959,7 @@ const videos = [
         date: "2026",
         published: "2026-11-16T06:46:46-08:00", // YouTube upload date (newest shows first)
         duration: "11:47",
-        category: "Research",
+        category: "Well-being",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/uYo-IU5yOJ8/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -972,7 +973,7 @@ const videos = [
         duration: "7:01",
         paperAuthors: "Casper et al. (2023)", // Paper explainers only
         paperVenue: "arXiv",
-        category: "Research",
+        category: "AI safety and alignment",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/qjK8LmDgPog/maxresdefault.jpg` // Auto-generated from YouTube
     },
@@ -986,14 +987,14 @@ const videos = [
         duration: "5:24",
         paperAuthors: "Williams et al. (2025)", // Paper explainers only
         paperVenue: "ICLR 2025",
-        category: "Research",
+        category: "AI safety and alignment",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/pgNZ4x0IsWI/maxresdefault.jpg` // Auto-generated from YouTube
     }
     // TO ADD MORE VIDEOS:
     // Copy an entry above, paste here, and modify id / title / videoId /
-    // description / date / category. Keep chatbot videos as "Chatbot"; give
-    // other Florea AI videos a different category (e.g. "Research Overview").
+    // description / published / duration / category (one of the button names
+    // listed at the top). Add paperAuthors / paperVenue for paper explainers only.
 ];
 
 // ============================================================================

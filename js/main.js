@@ -823,6 +823,12 @@ function loadVideos(filter = 'all') {
         const durationBadge = video.duration
             ? `<span class="video-duration">${video.duration}</span>`
             : '';
+        // "Nov 2026" from the YouTube upload date (read from the date part only,
+        // so the month never shifts with the viewer's time zone)
+        const ym = /^(\d{4})-(\d{2})/.exec(video.published || '');
+        const monthYear = ym
+            ? `${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+ym[2] - 1]} ${ym[1]}`
+            : video.date;
         // Citation line only for paper explainers (entries with paperAuthors)
         const citation = video.paperAuthors
             ? `<p class="video-citation">${video.paperAuthors}${video.paperVenue ? ` · <em>${video.paperVenue}</em>` : ''}</p>`
@@ -837,7 +843,7 @@ function loadVideos(filter = 'all') {
             </div>
             <div class="video-info">
                 <h3>${video.title}</h3>
-                <p class="video-meta">${video.date} | ${video.category}</p>
+                <p class="video-meta">${monthYear} · ${video.category}</p>
                 <p class="video-description">${video.description}</p>
                 ${citation}
                 <button onclick="openVideoModal('${video.id}')" class="btn btn-secondary">
