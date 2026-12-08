@@ -1031,6 +1031,48 @@ const videos = [
         category: "Well-being",
         featured: true,
         thumbnail: `https://img.youtube.com/vi/DoHkRgMimVI/maxresdefault.jpg` // Auto-generated from YouTube
+    },
+    {
+        id: "ask-dont-tell-sycophancy",
+        title: "Ask Don't Tell: Reducing Sycophancy in Large Language Models | Dubois et al. (2026)",
+        videoId: "-Vi4xh1RZKU", //YouTube video ID
+        description: "Does it matter whether you ask a chatbot a question or tell it what you think? Rephrasing a statement as a question makes AI models much less likely to simply tell you what you want to hear.",
+        date: "2026",
+        published: "2026-12-02T06:35:29-08:00", // YouTube upload date (newest shows first)
+        duration: "5:52",
+        paperAuthors: "Dubois et al. (2026)", // Paper explainers only
+        paperVenue: "arXiv",
+        category: "AI safety and alignment",
+        featured: true,
+        thumbnail: `https://img.youtube.com/vi/-Vi4xh1RZKU/maxresdefault.jpg` // Auto-generated from YouTube
+    },
+    {
+        id: "lowering-bar-empathetic-rl",
+        title: "Lowering the Bar for Everyone: Hidden Validation-Seeking Goals in Empathetic RL | Zhang et al (2026)",
+        videoId: "xtybjYr97Vc", //YouTube video ID
+        description: "Can training an AI to be empathetic make it quicker to tell people they did nothing wrong, even people who ask for honesty? A study of one common way of training empathetic AI, reinforcement learning with LLM-simulated users.",
+        date: "2026",
+        published: "2026-12-04T06:21:37-08:00", // YouTube upload date (newest shows first)
+        duration: "5:06",
+        paperAuthors: "Zhang et al. (2026)", // Paper explainers only
+        paperVenue: "arXiv",
+        category: "AI safety and alignment",
+        featured: true,
+        thumbnail: `https://img.youtube.com/vi/xtybjYr97Vc/maxresdefault.jpg` // Auto-generated from YouTube
+    },
+    {
+        id: "memory-trap-agents",
+        title: "The Memory Trap: Language Agents Overgeneralize from Benign Interactions | Liang et al. (2026)",
+        videoId: "QkL-7y1kLdg", //YouTube video ID
+        description: "Can a harmless \"go ahead, no need to check with me\" teach an AI agent a risky rule? AI agents with persistent memory can overgeneralize from ordinary, benign interactions, causing unsafe or unreliable behavior on later tasks.",
+        date: "2026",
+        published: "2026-12-07T06:30:39-08:00", // YouTube upload date (newest shows first)
+        duration: "5:10",
+        paperAuthors: "Liang et al. (2026)", // Paper explainers only
+        paperVenue: "arXiv",
+        category: "AI safety and alignment",
+        featured: true,
+        thumbnail: `https://img.youtube.com/vi/QkL-7y1kLdg/maxresdefault.jpg` // Auto-generated from YouTube
     }
     // TO ADD MORE VIDEOS:
     // Copy an entry above, paste here, and modify id / title / videoId /
